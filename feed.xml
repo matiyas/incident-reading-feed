@@ -5,9 +5,25 @@
 <link>https://matiyas.github.io/incident-reading-feed/</link>
 <description>About 15 minutes a day of real security incidents, chosen for web, API and IoT security.</description>
 <language>en</language>
-<lastBuildDate>Tue, 29 Dec 2026 23:15:20 +0100</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 23:35:00 +0100</lastBuildDate>
 <ttl>180</ttl>
 <atom:link href="https://matiyas.github.io/incident-reading-feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>TARS Wars: Exploited CVSS 10 Vulnerability in ByteDance’s AI Agent Exposes Hundreds of Thousands (10 min)</title>
+<link>https://pluto.security/blog/cvss-10-in-bytedance/</link>
+<guid isPermaLink="true">https://pluto.security/blog/cvss-10-in-bytedance/</guid>
+<pubDate>Tue, 29 Dec 2026 23:35:00 +0100</pubDate>
+<category>Unauthenticated RCE, DNS rebinding</category>
+<description>&lt;p&gt;ByteDance's UI-TARS desktop agent ships MCP servers as npm packages. Started with --port and no --host, the command server listens on every network interface (const HOST = host || '::' in startServer.ts) and asks for no credentials. One POST to /mcp that calls the run_command tool therefore runs a shell command on the machine. A second flaw: the server never checks the Host header, so a web page can reach even a localhost-only instance through DNS rebinding. The fix, a 127.0.0.1 default, was merged on GitHub in July 2026 but never published to npm, and the repository is now archived. VulnCheck reports exploitation seen on its canary network.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Why read it:&lt;/b&gt; Trains: finding command execution behind a missing login in a Node.js service. Read 'Bug #1', 'The patch that never shipped', 'How DNS rebinding works' and 'Chaining the two bugs'. Look for the single request that runs a command and the default value that opened the port.&lt;/p&gt;&lt;p&gt;Pluto Security, about 10 min. Topic: Unauthenticated RCE, DNS rebinding.&lt;/p&gt;</description>
+</item>
+<item>
+<title>Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups (5 min)</title>
+<link>https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html</link>
+<guid isPermaLink="true">https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html</guid>
+<pubDate>Tue, 29 Dec 2026 23:34:59 +0100</pubDate>
+<category>Authentication bypass, path confusion</category>
+<description>&lt;p&gt;Cacti, a PHP network-monitoring web application, decides whether a page needs a login from the last file name in the request path. On nginx setups that pass PHP requests to PHP-FPM without checking that the file exists, a request such as /cacti/user_admin.php/logout.php/ runs user_admin.php while Cacti sees logout.php, a page that skips the login check. An attacker can create a permanent admin account without signing in. Versions 1.2.0 to 1.2.31 are affected and no fixed release exists yet; the stopgaps are an nginx file-existence check and cgi.fix_pathinfo=0 in PHP-FPM. No attacks are confirmed, but proof-of-concept code is public.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Why read it:&lt;/b&gt; Trains: authentication bypass through path confusion between the web server and the application. Take the request path and work out which file nginx, PHP-FPM and Cacti each believe is being served. Then read the nginx rule that closes the gap.&lt;/p&gt;&lt;p&gt;The Hacker News, about 5 min. Topic: Authentication bypass, path confusion.&lt;/p&gt;</description>
+</item>
 <item>
 <title>React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget (6 min)</title>
 <link>https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html</link>
