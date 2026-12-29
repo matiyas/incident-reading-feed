@@ -3,34 +3,34 @@
 <channel>
 <title>Incident reading: daily picks</title>
 <link>https://matiyas.github.io/incident-reading-feed/</link>
-<description>About 15 minutes a day of real security incidents from Polish sources, chosen for web, API and IoT security.</description>
+<description>About 15 minutes a day of real security incidents, chosen for web, API and IoT security.</description>
 <language>en</language>
-<lastBuildDate>Tue, 29 Dec 2026 18:32:02 +0100</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 18:38:03 +0100</lastBuildDate>
 <ttl>180</ttl>
 <atom:link href="https://matiyas.github.io/incident-reading-feed/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>Atak na 1Password to cenna lekcja, ale wnioski z niej są inne niż sądzicie (8 min)</title>
-<link>https://niebezpiecznik.pl/post/atak-na-1password-to-cenna-lekcja-ale-wnioski-z-niej-sa-inne-niz-sadzicie/</link>
-<guid isPermaLink="true">https://niebezpiecznik.pl/post/atak-na-1password-to-cenna-lekcja-ale-wnioski-z-niej-sa-inne-niz-sadzicie/</guid>
-<pubDate>Tue, 29 Dec 2026 18:32:02 +0100</pubDate>
-<category>CI/CD, stolen tokens</category>
-<description>&lt;p&gt;A fake recruiter on LinkedIn gave a 1Password developer a coding task. Cloning it on a personal computer ran malicious code. Over an existing SSH connection the attacker reached the developer's work Linux machine and stole a GitHub CLI OAuth token with access to the company's GitHub organization. Logs of CI/CD workflows then gave up three GitHub App private keys, which let a malicious tag get past a misconfigured tag protection and deployment approval. Three of five pushed commits reached production within 21 minutes. Names and e-mail addresses of some customers were copied; vaults and encryption keys were not.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Why read it:&lt;/b&gt; For each hop, name the one control that would have stopped it: separate private and work machines, narrow token scopes, no secrets in CI logs, strict tag protection. Then compare your list with the author's conclusions at the end.&lt;/p&gt;&lt;p&gt;Niebezpiecznik, about 8 min. Topic: CI/CD, stolen tokens.&lt;/p&gt;</description>
+<title>React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget (6 min)</title>
+<link>https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html</link>
+<guid isPermaLink="true">https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html</guid>
+<pubDate>Tue, 29 Dec 2026 15:34:41 +0100</pubDate>
+<category>RCE, SQL injection, secrets</category>
+<description>&lt;p&gt;An attacker used the React2Shell bug (CVE-2025-55182) in a company's Next.js front end, moved into its Kubernetes cluster and read the LiteLLM master key from the application's environment, then created an API key with a $1,000,000 budget. A second campaign used blind SQL injection in a LiteLLM gateway to extract encrypted AI provider credentials. A third tried SSRF against the AWS metadata service and SQL injection through the Authorization header, without success.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Why read it:&lt;/b&gt; One story shows remote code execution in a JavaScript framework, SQL injection, SSRF attempts against cloud metadata, and what a single leaked secret is worth. Notice where the master key was stored.&lt;/p&gt;&lt;p&gt;The Hacker News, about 6 min. Topic: RCE, SQL injection, secrets.&lt;/p&gt;</description>
 </item>
 <item>
-<title>Znaleziono backdoor w Anacronie w repozytorium Debiana (6 min)</title>
-<link>https://sekurak.pl/znaleziono-backdoor-w-anacronie-w-repozytorium-debiana/</link>
-<guid isPermaLink="true">https://sekurak.pl/znaleziono-backdoor-w-anacronie-w-repozytorium-debiana/</guid>
-<pubDate>Tue, 29 Dec 2026 18:32:01 +0100</pubDate>
-<category>Supply chain backdoor</category>
-<description>&lt;p&gt;A backdoor sat in Debian's anacron package for about a year. A contributor's commit from December 2025, presented as a feature that detects edited scripts, was accepted by the maintainer and shipped in versions 2.3-46 to 2.3-53. When a file in /tmp was exactly 4096 bytes long and its SHA-256 hash matched a value hardcoded in anacron, its contents ran as root and part of the usual logging was skipped. Google researchers reported it on 24 December 2026 and Debian removed the feature in 2.3-53.1 the same day. The affected versions were in unstable and testing, not in stable. Who controlled the contributor's account is not known.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Why read it:&lt;/b&gt; A supply chain attack hidden inside a plausible security feature. Notice how small the trigger is, how hard it would be to catch in code review, and what limited the damage: the staged path from unstable to stable.&lt;/p&gt;&lt;p&gt;Sekurak, about 6 min. Topic: Supply chain backdoor.&lt;/p&gt;</description>
+<title>Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public (6 min)</title>
+<link>https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html</link>
+<guid isPermaLink="true">https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html</guid>
+<pubDate>Tue, 29 Dec 2026 15:34:40 +0100</pubDate>
+<category>SQL injection, API</category>
+<description>&lt;p&gt;A researcher published Halo2Shell, an exploit chain for the HaloPSA service desk product. An unsafe SQL lookup in the /api/tickets endpoint, reachable without login, lets an attacker create an API application with administrator rights. Later steps write files to the server and run code through the bundled wkhtmltoimage tool. Halo took all hosted instances offline and patched the flaw; a day later it confirmed attacks on unpatched self-hosted servers.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Why read it:&lt;/b&gt; A full chain from SQL injection in an unauthenticated API endpoint to admin access and code execution. The containment advice is a good model for the recommendation section of a report.&lt;/p&gt;&lt;p&gt;The Hacker News, about 6 min. Topic: SQL injection, API.&lt;/p&gt;</description>
 </item>
 <item>
-<title>Wyciek danych ❌ kart płatniczych ze sklepu Flexispot (numer / data ważności / CVV) (2 min)</title>
-<link>https://sekurak.pl/wyciek-danych-%e2%9d%8c-kart-platniczych-ze-sklepu-flexispot-numer-data-waznosci-cvv/</link>
-<guid isPermaLink="true">https://sekurak.pl/wyciek-danych-%e2%9d%8c-kart-platniczych-ze-sklepu-flexispot-numer-data-waznosci-cvv/</guid>
-<pubDate>Tue, 29 Dec 2026 18:32:00 +0100</pubDate>
-<category>Card skimmer, e-commerce</category>
-<description>&lt;p&gt;The Polish online shop Flexispot told customers that an unauthorized change to its checkout configuration let attackers install malicious code that captured data entered during payment: name, e-mail, phone, addresses, and the card number, expiry date and CVV. The article quotes the shop's notice and gives advice for affected customers. It does not say how the code got onto the page, how long it was active or how many customers were affected.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Why read it:&lt;/b&gt; This reads like a web skimmer: code on the checkout page copies what the customer types, so the payment provider never sees a breach. Think about what would detect a changed checkout page, such as CSP, Subresource Integrity or file integrity monitoring.&lt;/p&gt;&lt;p&gt;Sekurak, about 2 min. Topic: Card skimmer, e-commerce.&lt;/p&gt;</description>
+<title>mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server (4 min)</title>
+<link>https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html</link>
+<guid isPermaLink="true">https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html</guid>
+<pubDate>Tue, 29 Dec 2026 15:34:39 +0100</pubDate>
+<category>File read, credentials</category>
+<description>&lt;p&gt;Attackers are exploiting a flaw in SOGo, the webmail that mailcow enables by default. Without signing in they can read files inside the SOGo container, because the underlying SOPE framework did not check resource names and paths or decode URLs correctly. Those files hold a Dovecot master credential that can sign in as any mailbox, so one file read exposes every mailbox on the server. mailcow patched SOPE itself and limited the credential to localhost and the SOGo container.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Why read it:&lt;/b&gt; An unauthenticated file read becomes a full compromise because of one over-privileged internal credential. Compare the two fixes: one removes the bug, the other limits the damage.&lt;/p&gt;&lt;p&gt;The Hacker News, about 4 min. Topic: File read, credentials.&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
