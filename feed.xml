@@ -5,7 +5,7 @@
 <link>https://matiyas.github.io/incident-reading-feed/</link>
 <description>About 15 minutes a day of real security incidents, chosen for web, API and IoT security.</description>
 <language>en</language>
-<lastBuildDate>Tue, 29 Dec 2026 18:38:03 +0100</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 23:15:20 +0100</lastBuildDate>
 <ttl>180</ttl>
 <atom:link href="https://matiyas.github.io/incident-reading-feed/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
@@ -23,14 +23,6 @@
 <pubDate>Tue, 29 Dec 2026 15:34:40 +0100</pubDate>
 <category>SQL injection, API</category>
 <description>&lt;p&gt;A researcher published Halo2Shell, an exploit chain for the HaloPSA service desk product. An unsafe SQL lookup in the /api/tickets endpoint, reachable without login, lets an attacker create an API application with administrator rights. Later steps write files to the server and run code through the bundled wkhtmltoimage tool. Halo took all hosted instances offline and patched the flaw; a day later it confirmed attacks on unpatched self-hosted servers.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Why read it:&lt;/b&gt; A full chain from SQL injection in an unauthenticated API endpoint to admin access and code execution. The containment advice is a good model for the recommendation section of a report.&lt;/p&gt;&lt;p&gt;The Hacker News, about 6 min. Topic: SQL injection, API.&lt;/p&gt;</description>
-</item>
-<item>
-<title>mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server (4 min)</title>
-<link>https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html</link>
-<guid isPermaLink="true">https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html</guid>
-<pubDate>Tue, 29 Dec 2026 15:34:39 +0100</pubDate>
-<category>File read, credentials</category>
-<description>&lt;p&gt;Attackers are exploiting a flaw in SOGo, the webmail that mailcow enables by default. Without signing in they can read files inside the SOGo container, because the underlying SOPE framework did not check resource names and paths or decode URLs correctly. Those files hold a Dovecot master credential that can sign in as any mailbox, so one file read exposes every mailbox on the server. mailcow patched SOPE itself and limited the credential to localhost and the SOGo container.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Why read it:&lt;/b&gt; An unauthenticated file read becomes a full compromise because of one over-privileged internal credential. Compare the two fixes: one removes the bug, the other limits the damage.&lt;/p&gt;&lt;p&gt;The Hacker News, about 4 min. Topic: File read, credentials.&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
