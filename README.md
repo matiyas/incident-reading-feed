@@ -4,4 +4,6 @@ An RSS feed with two or three security incident articles per day, about 15 minut
 
 Feed address: https://matiyas.github.io/incident-reading-feed/feed.xml
 
+For a reader whose search does not find the address, import `incident-reading.opml`. It holds this one feed.
+
 `feed.xml` is generated. Changes made by hand are overwritten by the next daily update. The `gh-pages` branch mirrors `main` and is what GitHub Pages serves.
