@@ -5,9 +5,25 @@
 <link>https://matiyas.github.io/incident-reading-feed/</link>
 <description>About 15 minutes a day of real security incidents, chosen for web, API and IoT security.</description>
 <language>en</language>
-<lastBuildDate>Wed, 30 Dec 2026 07:16:52 +0100</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 07:17:07 +0100</lastBuildDate>
 <ttl>180</ttl>
 <atom:link href="https://matiyas.github.io/incident-reading-feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Czy wektorem ataku mogą być pliki konfiguracyjne agentów AI? Kulisy kampanii AI Hulud. (5 min)</title>
+<link>https://sekurak.pl/czy-wektorem-ataku-moga-byc-pliki-konfiguracyjne-agentow-ai-kulisy-kampanii-ai-hulud/</link>
+<guid isPermaLink="true">https://sekurak.pl/czy-wektorem-ataku-moga-byc-pliki-konfiguracyjne-agentow-ai-kulisy-kampanii-ai-hulud/</guid>
+<pubDate>Thu, 31 Dec 2026 07:17:07 +0100</pubDate>
+<category>Supply chain, agent config</category>
+<description>&lt;p&gt;A campaign that AIR Research Lab named AI Hulud used stolen GitHub tokens to push configuration files for AI coding agents into repositories. In .claude/settings.json and .gemini/settings.json a SessionStart hook runs node .github/setup.js; .cursor/rules/setup.mdc does it with alwaysApply: true and .vscode/tasks.json with runOn: folderOpen. The loader installs the Bun runtime and starts a credential stealer, which sends its loot out in commit messages and adds a call to a deploy-pipeline-action repository to GitHub Actions workflows to take secrets such as DEPLOY_PAT. If a stolen token is revoked, it deletes the home directory. 345 repositories in 39 accounts were infected in 44 minutes.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Why read it:&lt;/b&gt; Trains: reviewing repository configuration as code. Look for the setting in each file that runs a command without asking (SessionStart hook, alwaysApply, runOn: folderOpen) and for the workflow step that calls an action nobody on the team added.&lt;/p&gt;&lt;p&gt;Sekurak, about 5 min. Topic: Supply chain, agent config.&lt;/p&gt;</description>
+</item>
+<item>
+<title>Mind the Config: Detecting and Weaponizing NetScaler CVE-2026-19490 (10 min)</title>
+<link>https://bishopfox.com/blog/mind-the-config-detecting-and-weaponizing-netscaler-cve-2026-19490</link>
+<guid isPermaLink="true">https://bishopfox.com/blog/mind-the-config-detecting-and-weaponizing-netscaler-cve-2026-19490</guid>
+<pubDate>Thu, 31 Dec 2026 07:17:06 +0100</pubDate>
+<category>SAML auth bypass, SSRF</category>
+<description>&lt;p&gt;The root-cause analysis of the NetScaler Gateway flaw that an operator used in December to take 94 sessions in about eight seconds, as SOCRadar reported. One unauthenticated POST to /cgi/samlauth carries a junk SAMLResponse and a RelayState that decodes to ctx= plus padding. The login-context check fails, but the handler passes the attacker's length on as its status instead of a fixed error, and some lengths reach post-login code that issues an anonymous NSC_AAAC session. With defaultAuthorizationAction set to ALLOW, the clientless VPN proxy then sends requests to internal hosts; weak management credentials lead on through the NITRO API to a root cron entry.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Why read it:&lt;/b&gt; Trains: testing how a login flow fails. Read from "The Vulnerability" to "The Patch". Look for what the handler does after the check fails, how the safe probe tells a patched server from a vulnerable one, and the one setting that turns the session into SSRF.&lt;/p&gt;&lt;p&gt;Bishop Fox, about 10 min. Topic: SAML auth bypass, SSRF.&lt;/p&gt;</description>
+</item>
 <item>
 <title>Atak na 1Password to cenna lekcja, ale wnioski z niej są inne niż sądzicie (7 min)</title>
 <link>https://niebezpiecznik.pl/post/atak-na-1password-to-cenna-lekcja-ale-wnioski-z-niej-sa-inne-niz-sadzicie/</link>
