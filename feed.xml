@@ -5,9 +5,25 @@
 <link>https://matiyas.github.io/incident-reading-feed/</link>
 <description>About 15 minutes a day of real security incidents, chosen for web, API and IoT security.</description>
 <language>en</language>
-<lastBuildDate>Thu, 31 Dec 2026 07:17:07 +0100</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 07:16:23 +0100</lastBuildDate>
 <ttl>180</ttl>
 <atom:link href="https://matiyas.github.io/incident-reading-feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Public "Halo2Shell" Exploit Gives Unauthenticated Attackers SYSTEM Access on HaloPSA Servers (7 min)</title>
+<link>https://www.huntress.com/blog/halo2shell-halopsa</link>
+<guid isPermaLink="true">https://www.huntress.com/blog/halo2shell-halopsa</guid>
+<pubDate>Fri, 01 Jan 2027 07:16:23 +0100</pubDate>
+<category>SQL injection, API</category>
+<description>&lt;p&gt;Huntress analyses the public Halo2Shell exploit for the HaloPSA service desk and reports what it saw in real attacks. An anonymous POST to /api/Tickets with _importtype set to slack gets past the check that limits anonymous callers, and a caller-supplied sqllookup value then runs the attacker's SQL as the application's database login. The exploit creates an admin API key, stages files through email storage and injects a payload through POST /api/EmailTemplate/preview, which the bundled wkhtmltoimage.exe renders into command execution; SeImpersonatePrivilege lifts it to SYSTEM. From 28 December Huntress saw 223 exploit requests from three IP addresses against one organisation.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Why read it:&lt;/b&gt; Trains: SQL injection in an unauthenticated API endpoint and how it grows into code execution. Read 'Background', 'Technical Details' and 'Mitigation Guidance'. For each of the seven steps, name the check that was missing.&lt;/p&gt;&lt;p&gt;Huntress, about 7 min. Topic: SQL injection, API.&lt;/p&gt;</description>
+</item>
+<item>
+<title>Scan or Attack? 51 ToolShell Requests Hit My Honeypot [Guest Diary] (10 min)</title>
+<link>https://isc.sans.edu/diary/rss/33658</link>
+<guid isPermaLink="true">https://isc.sans.edu/diary/rss/33658</guid>
+<pubDate>Fri, 01 Jan 2027 07:16:22 +0100</pubDate>
+<category>Auth bypass, deserialization</category>
+<description>&lt;p&gt;A honeypot operator takes apart 51 requests that used the ToolShell chain against on-premises SharePoint. The login check is skipped by a POST to /_layouts/15/ToolPane.aspx whose Referer is /_layouts/SignOut.aspx. The body field MSOTlPn_DWP then carries a control whose CompressedDataTable attribute holds a base64, gzip-compressed serialized object, which SharePoint deserializes and runs. The author unpacks the payloads: ysoserial.net gadgets, most of them scanner checks that call back to oast.me, one with an X-Nuclei header. In the 2025 attacks the same request dropped spinstall0.aspx to steal ASP.NET machine keys. The diary ends with what to alert on.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Why read it:&lt;/b&gt; Trains: reading a real exploit request and spotting an authentication bypass that trusts the Referer header. In 'What ToolShell is?' and 'Opening the payloads', find the header that skips the login and the field that carries the serialized object, then follow how the payload is unpacked.&lt;/p&gt;&lt;p&gt;SANS Internet Storm Center, about 10 min. Topic: Auth bypass, deserialization.&lt;/p&gt;</description>
+</item>
 <item>
 <title>Czy wektorem ataku mogą być pliki konfiguracyjne agentów AI? Kulisy kampanii AI Hulud. (5 min)</title>
 <link>https://sekurak.pl/czy-wektorem-ataku-moga-byc-pliki-konfiguracyjne-agentow-ai-kulisy-kampanii-ai-hulud/</link>
