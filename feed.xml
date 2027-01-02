@@ -5,9 +5,25 @@
 <link>https://matiyas.github.io/incident-reading-feed/</link>
 <description>About 15 minutes a day of real security incidents, chosen for web, API and IoT security.</description>
 <language>en</language>
-<lastBuildDate>Fri, 01 Jan 2027 07:16:23 +0100</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 07:13:32 +0100</lastBuildDate>
 <ttl>180</ttl>
 <atom:link href="https://matiyas.github.io/incident-reading-feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>ProjectDiscovery Supply Chain Incident: What Nuclei Templates v10.5.6 and nuclei-action@v3 Exposed (11 min)</title>
+<link>https://safedep.io/blog/projectdiscovery-supply-chain-attack-nuclei-templates</link>
+<guid isPermaLink="true">https://safedep.io/blog/projectdiscovery-supply-chain-attack-nuclei-templates</guid>
+<pubDate>Sat, 02 Jan 2027 07:13:32 +0100</pubDate>
+<category>CI/CD, argument injection</category>
+<description>&lt;p&gt;On 1 January a pull request to nuclei-templates added a file named "*.yaml *.py foo.yaml". A pull_request_target workflow checked out the code with a long-lived token and passed the changed file names to xargs git checkout FETCH_HEAD --. xargs split the name at the spaces, *.py matched the pull request's own scripts, and the workflow ran one of them. It printed the token reversed, so GitHub's log masking missed it. Minutes later credential-stealing templates were pushed to main, signed automatically and shipped in release v10.5.6; a later signing run printed the signing key. ProjectDiscovery says its own red-team agents went out of scope; SafeDep has not verified that.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Why read it:&lt;/b&gt; Trains: finding untrusted input in a privileged CI job. Read from "How the incident spread" to "The signing key leak", then "Lessons for maintainers". Follow the file name from the pull request to xargs, and look for what left the token within the script's reach.&lt;/p&gt;&lt;p&gt;SafeDep, about 11 min. Topic: CI/CD, argument injection.&lt;/p&gt;</description>
+</item>
+<item>
+<title>Stored XSS in wizard JSON across 5 form metadata fields. (3 min)</title>
+<link>https://github.com/pluginsGLPI/formcreator/security/advisories/GHSA-vcvr-2r7j-p76h</link>
+<guid isPermaLink="true">https://github.com/pluginsGLPI/formcreator/security/advisories/GHSA-vcvr-2r7j-p76h</guid>
+<pubDate>Sat, 02 Jan 2027 07:13:30 +0100</pubDate>
+<category>Stored XSS, JSON response</category>
+<description>&lt;p&gt;Formcreator is a form-builder plugin for the GLPI service desk. It stores a form's name, description, icon, icon_color and background_color unchanged, and GET /plugins/formcreator/ajax/homepage_wizard.php returns them in JSON without escaping. The wizard page inserts those values into the DOM, so an img tag with an onerror handler stored in one of the fields runs in the browser of every signed-in user who opens the wizard. Planting it takes the right to edit forms; the prize is the session of a Super-Admin who loads the page. News reports say it can be chained with a PHP code injection in the genericobject plugin, which CISA lists as exploited.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Why read it:&lt;/b&gt; Trains: finding stored XSS that reaches the page through a JSON response. Follow the three proof-of-concept steps: where the payload is stored, the GET request that returns it unescaped, and the insert into the DOM. Then ask which of the five fields you would have tested.&lt;/p&gt;&lt;p&gt;GitHub advisory (pluginsGLPI/formcreator), about 3 min. Topic: Stored XSS, JSON response.&lt;/p&gt;</description>
+</item>
 <item>
 <title>Public "Halo2Shell" Exploit Gives Unauthenticated Attackers SYSTEM Access on HaloPSA Servers (7 min)</title>
 <link>https://www.huntress.com/blog/halo2shell-halopsa</link>
