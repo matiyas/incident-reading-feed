@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+<head>
+<title>Leak alerts</title>
+</head>
+<body>
+<outline text="Leak alerts" title="Leak alerts">
+<outline type="rss" text="Have I Been Pwned: new leaks" title="Have I Been Pwned: new leaks" xmlUrl="https://feeds.feedburner.com/HaveIBeenPwnedLatestBreaches" htmlUrl="https://haveibeenpwned.com/"/>
+<outline type="rss" text="Sekurak: wycieki" title="Sekurak: wycieki" xmlUrl="https://sekurak.pl/tag/wyciek/feed/" htmlUrl="https://sekurak.pl/tag/wyciek/"/>
+</outline>
+</body>
+</opml>

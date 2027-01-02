@@ -1,0 +1,39 @@
+:root{color-scheme:light dark;--bg:#fff;--fg:#1c1f23;--soft:#5b6470;--line:#dfe3e8;
+--card:#f6f7f9;--link:#0b57b0;--x:#b3261e;--h:#9a5200}
+@media(prefers-color-scheme:dark){:root{--bg:#15181c;--fg:#e6e8eb;--soft:#a2abb6;--line:#2d333a;
+--card:#1d2126;--link:#8ab8f5;--x:#ff8a80;--h:#f0b46c}}
+*{box-sizing:border-box}
+body{margin:0 auto;padding:1rem 1rem 4rem;max-width:46rem;background:var(--bg);color:var(--fg);
+font:1rem/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-wrap:anywhere}
+h1{font-size:1.45rem;line-height:1.25;margin:.5rem 0}
+h2{font-size:1.1rem;margin:2rem 0 .25rem}
+h4{font-size:.85rem;margin:.9rem 0 .15rem;color:var(--soft)}
+p{margin:.25rem 0 .6rem}
+a{color:var(--link)}
+code{font:.88em ui-monospace,"Roboto Mono",Menlo,monospace;background:var(--card);padding:.05em .25em;
+border-radius:3px}
+pre{overflow-x:auto;background:var(--card);padding:.75rem;border-radius:6px}
+pre code{background:none;padding:0}
+ol,ul{padding-left:1.4rem;margin:.25rem 0 .6rem}
+li{margin:.3rem 0}
+details.c{border-top:1px solid var(--line)}
+details.c>summary{display:grid;grid-template-columns:2.6rem 1fr;gap:0 .5rem;padding:.65rem 0;
+cursor:pointer;list-style:none}
+details.c>summary::-webkit-details-marker{display:none}
+details.c[open]{padding-bottom:.75rem}
+details.c[open]>summary .t{font-weight:600}
+.s{grid-row:span 2;font-variant-numeric:tabular-nums}
+.x{color:var(--x)}
+.h{color:var(--h)}
+.m,.d,footer{font-size:.85rem;color:var(--soft)}
+.m{grid-column:2}
+.tools{padding:.6rem 0}
+.tools input{width:100%;font:inherit;padding:.5rem .6rem;border:1px solid var(--line);border-radius:6px;
+background:var(--card);color:inherit}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.5rem}
+.chips button{font:inherit;font-size:.85rem;padding:.35rem .7rem;border:1px solid var(--line);
+border-radius:99px;background:none;color:inherit;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+[hidden]{display:none!important}
+footer{margin-top:3rem;border-top:1px solid var(--line);padding-top:1rem}

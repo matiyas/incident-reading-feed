@@ -1,13 +1,302 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-<title>Incident reading: daily picks</title>
+<title>Cybersecurity daily</title>
 <link>https://matiyas.github.io/incident-reading-feed/</link>
-<description>About 15 minutes a day of real security incidents, chosen for web, API and IoT security.</description>
+<description>Data leaks, major attacks, new high and critical CVEs and articles worth learning from.</description>
 <language>en</language>
-<lastBuildDate>Sat, 02 Jan 2027 07:13:32 +0100</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 19:27:55 +0100</lastBuildDate>
 <ttl>180</ttl>
 <atom:link href="https://matiyas.github.io/incident-reading-feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Leak: Profimo (loans, pozyczki.profimo.pl): PESEL, ID card and bank account numbers, password hashes (3 min)</title>
+<link>https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/cyberatak-na-polska-firme-pozyczkowa-wyciekly-dane-klientow</link>
+<guid isPermaLink="true">https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/cyberatak-na-polska-firme-pozyczkowa-wyciekly-dane-klientow</guid>
+<pubDate>Sat, 02 Jan 2027 19:27:55 +0100</pubDate>
+<category>Leak</category>
+<description>&lt;p&gt;Prometeusz Finanse, the Polish lender behind the Profimo brand, confirmed a break-in on 27 December 2026. It covers customers and people who only applied for a loan. A database with about 407,000 people was offered for sale; that number comes from the seller, and the company is still counting. How the attackers got in is not stated.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What leaked:&lt;/b&gt; PESEL numbers, ID card numbers, addresses and contact details, bank account numbers, data on jobs and income, logins with their history, and password hashes. The type of hash is not stated.&lt;/p&gt;&lt;p&gt;&lt;b&gt;If you have an account there:&lt;/b&gt; Reserve your PESEL number (free, in the mObywatel app). Change the password wherever you used the same one. The company says it will write to everyone affected by e-mail or SMS, and that the data can soon be checked on the government site below.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Check yourself:&lt;/b&gt; &lt;a href="https://bezpiecznedane.gov.pl/"&gt;https://bezpiecznedane.gov.pl/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;CyberDefence24, in Polish, about 3 min.&lt;/p&gt;</description>
+</item>
+<item>
+<title>Leak: GoOut (event tickets): names, e-mail addresses and password hashes (5 min)</title>
+<link>https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberatak-na-czeska-platforme-biletowa-mozliwy-wyciek-danych-polakow</link>
+<guid isPermaLink="true">https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberatak-na-czeska-platforme-biletowa-mozliwy-wyciek-danych-polakow</guid>
+<pubDate>Sat, 02 Jan 2027 19:27:54 +0100</pubDate>
+<category>Leak</category>
+<description>&lt;p&gt;The Czech ticket service GoOut, which also has a Polish version, was attacked on 20 December 2026 through a flaw in its code. It wrote to users on 28 December, and users in Poland got the warning too. The number of accounts is not stated.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What leaked:&lt;/b&gt; Names, e-mail addresses and hashed passwords. The type of hash is not stated.&lt;/p&gt;&lt;p&gt;&lt;b&gt;If you have an account there:&lt;/b&gt; Change the GoOut password, and change it everywhere else you used it. Turn on two-step verification where you can. Be careful with e-mails that seem to come from GoOut: open the site yourself instead of using a link.&lt;/p&gt;&lt;p&gt;CyberDefence24, in Polish, about 5 min.&lt;/p&gt;</description>
+</item>
+<item>
+<title>Leak: Pepper.pl: user names, e-mail addresses and password hashes (1 min)</title>
+<link>https://sekurak.pl/wlamanie-do-pepper-pl-wyciekly-hasla-w-formie-hashy/</link>
+<guid isPermaLink="true">https://sekurak.pl/wlamanie-do-pepper-pl-wyciekly-hasla-w-formie-hashy/</guid>
+<pubDate>Sat, 02 Jan 2027 19:27:53 +0100</pubDate>
+<category>Leak</category>
+<description>&lt;p&gt;Somebody could copy the user database of the bargain site pepper.pl from the night of 3 to 4 December 2026. The way in was a tool of an outside supplier that Pepper uses internally. Pepper found it on 16 December during a routine security check and confirmed it to its users. The number of accounts is not stated.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What leaked:&lt;/b&gt; User names, e-mail addresses and password hashes. The type of hash is not stated.&lt;/p&gt;&lt;p&gt;&lt;b&gt;If you have an account there:&lt;/b&gt; Change the password on Pepper, and change it everywhere else you used it. Use a different password for every service, and turn on two-step verification where you can.&lt;/p&gt;&lt;p&gt;Sekurak, in Polish, about 1 min.&lt;/p&gt;</description>
+</item>
+<item>
+<title>Leak: Flexispot.pl (online shop): full payment card data, CVV included (2 min)</title>
+<link>https://sekurak.pl/wyciek-danych-%e2%9d%8c-kart-platniczych-ze-sklepu-flexispot-numer-data-waznosci-cvv/</link>
+<guid isPermaLink="true">https://sekurak.pl/wyciek-danych-%e2%9d%8c-kart-platniczych-ze-sklepu-flexispot-numer-data-waznosci-cvv/</guid>
+<pubDate>Sat, 02 Jan 2027 19:27:52 +0100</pubDate>
+<category>Leak</category>
+<description>&lt;p&gt;Attackers changed the checkout page of flexispot.pl and added code that copied what buyers typed while paying. The shop confirmed it; Sekurak reported it on 24 December 2026. How long the code was there and how many people paid in that time is not stated.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What leaked:&lt;/b&gt; Card number, expiry date and CVV, plus name, e-mail address, phone number, delivery and billing address.&lt;/p&gt;&lt;p&gt;&lt;b&gt;If you have an account there:&lt;/b&gt; If you paid there by card, call your bank and ask for a new card. Check your latest transactions, small amounts too, and turn on alerts for every card payment.&lt;/p&gt;&lt;p&gt;Sekurak, in Polish, about 2 min.&lt;/p&gt;</description>
+</item>
+<item>
+<title>Leak: Tauron (energy): PESEL, address, contact and billing data (5 min)</title>
+<link>https://www.money.pl/gospodarka/wielki-wyciek-danych-tauron-pisze-do-klientow-co-moze-sie-stac-7364985477421472a.html</link>
+<guid isPermaLink="true">https://www.money.pl/gospodarka/wielki-wyciek-danych-tauron-pisze-do-klientow-co-moze-sie-stac-7364985477421472a.html</guid>
+<pubDate>Sat, 02 Jan 2027 19:27:51 +0100</pubDate>
+<category>Leak</category>
+<description>&lt;p&gt;The energy company Tauron was attacked on 17 December 2026 and sent letters to customers on 23 December. It reported the case to the data protection office and the police. How many customers are affected and how the attackers got in is not stated.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What leaked:&lt;/b&gt; Name, PESEL, customer number, Mój TAURON user name, address, phone, e-mail, amounts due, meter readings and messages to the company. Tauron says that login passwords and the bank accounts customers pay from are not included.&lt;/p&gt;&lt;p&gt;&lt;b&gt;If you have an account there:&lt;/b&gt; Reserve your PESEL number (free, in mObywatel or at a local office). Do not trust callers who say they are from Tauron: hang up and call the company yourself. Forward suspicious SMS messages to 8080.&lt;/p&gt;&lt;p&gt;Money.pl, in Polish, about 5 min.&lt;/p&gt;</description>
+</item>
+<item>
+<title>Leak: Pyszne.pl, through its courier company Stuart: addresses, orders, phone numbers (2 min)</title>
+<link>https://sekurak.pl/pyszne-pl-informuje-o-incydencie-bezpieczenstwa-wycieku/</link>
+<guid isPermaLink="true">https://sekurak.pl/pyszne-pl-informuje-o-incydencie-bezpieczenstwa-wycieku/</guid>
+<pubDate>Sat, 02 Jan 2027 19:27:50 +0100</pubDate>
+<category>Leak</category>
+<description>&lt;p&gt;Not Pyszne.pl itself but Stuart Polska, which delivers its orders, was attacked on 7 December 2026. It concerns orders placed from 5 December 2025 to 19 October 2026. The number of people and the way in are not stated.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What leaked:&lt;/b&gt; Name, delivery address, notes for the courier and order details. For some orders also e-mail address, phone number, date of birth, and the texts exchanged with the courier. Passwords are not mentioned.&lt;/p&gt;&lt;p&gt;&lt;b&gt;If you have an account there:&lt;/b&gt; Expect scam messages that quote a real order or your address. Do not pay extra delivery fees from a link in a message.&lt;/p&gt;&lt;p&gt;Sekurak, in Polish, about 2 min.&lt;/p&gt;</description>
+</item>
+<item>
+<title>Leak: KIR (certificates for electronic signatures): PESEL and ID document numbers (1 min)</title>
+<link>https://sekurak.pl/incydent-bezpieczenstwa-w-krajowej-izbie-rozliczeniowej-kir-wyciek-danych-osobowych-w-tym-numerow-dokumentow-tozsamosci/</link>
+<guid isPermaLink="true">https://sekurak.pl/incydent-bezpieczenstwa-w-krajowej-izbie-rozliczeniowej-kir-wyciek-danych-osobowych-w-tym-numerow-dokumentow-tozsamosci/</guid>
+<pubDate>Sat, 02 Jan 2027 19:27:49 +0100</pubDate>
+<category>Leak</category>
+<description>&lt;p&gt;Krajowa Izba Rozliczeniowa was attacked on 15 December 2026. It concerns some of the customers who asked online to renew a certificate on a card. KIR says that the certificates themselves are safe and need not be replaced. The number of people is not stated.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What leaked:&lt;/b&gt; Name, e-mail address, PESEL, type and number of the identity document, number and name of the certificate. Passwords are not mentioned.&lt;/p&gt;&lt;p&gt;&lt;b&gt;If you have an account there:&lt;/b&gt; Reserve your PESEL number (free, in the mObywatel app) and watch for calls or e-mails about your signature certificate. The government site below lists this leak.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Check yourself:&lt;/b&gt; &lt;a href="https://bezpiecznedane.gov.pl/"&gt;https://bezpiecznedane.gov.pl/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sekurak, in Polish, about 1 min.&lt;/p&gt;</description>
+</item>
+<item>
+<title>Leak: faktura.pl (invoicing): invoices and other documents, mostly from 2008 to 2022 (1 min)</title>
+<link>https://sekurak.pl/duzy-wyciek-danych-finansowych-ksiegowych-z-faktura-pl-dane-z-kilkunastu-lat/</link>
+<guid isPermaLink="true">https://sekurak.pl/duzy-wyciek-danych-finansowych-ksiegowych-z-faktura-pl-dane-z-kilkunastu-lat/</guid>
+<pubDate>Sat, 02 Jan 2027 19:27:48 +0100</pubDate>
+<category>Leak</category>
+<description>&lt;p&gt;A flaw let an outsider download documents from the invoicing service faktura.pl. The company says it found and removed the flaw on 17 December 2026. 94% of the files are from 2008 to 2022. The total number of files and customers is not stated.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What leaked:&lt;/b&gt; Mostly invoices, perhaps also contracts and other documents. The company says that invoices from 2026, passwords, card data and KSeF certificates are not included.&lt;/p&gt;&lt;p&gt;&lt;b&gt;If you have an account there:&lt;/b&gt; Expect fake invoices that quote real old ones. Before you pay to a new account number, confirm it with the supplier by phone.&lt;/p&gt;&lt;p&gt;Sekurak, in Polish, about 1 min.&lt;/p&gt;</description>
+</item>
+<item>
+<title>Leak: START Parking (car parks at Polish airports): bookings, contact data, number plates (2 min)</title>
+<link>https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/parkujesz-przy-lotnisku-wyciekly-dane-klientow-sieci-parkingow</link>
+<guid isPermaLink="true">https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/parkujesz-przy-lotnisku-wyciekly-dane-klientow-sieci-parkingow</guid>
+<pubDate>Sat, 02 Jan 2027 19:27:47 +0100</pubDate>
+<category>Leak</category>
+<description>&lt;p&gt;Somebody got into the booking system of START Parking, one of the largest airport parking networks in Poland, on 23 December 2026 and downloaded bookings. The company noticed it on 27 December and wrote to customers. The number of people and the way in are not stated.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What leaked:&lt;/b&gt; Name, e-mail address, phone number, car registration number, dates, flight numbers, amounts paid, booking codes and invoice data. Passwords and card numbers are not on the list.&lt;/p&gt;&lt;p&gt;&lt;b&gt;If you have an account there:&lt;/b&gt; Be careful with messages that quote your booking or your flight. Check a booking only on the company's own site.&lt;/p&gt;&lt;p&gt;CyberDefence24, in Polish, about 2 min.&lt;/p&gt;</description>
+</item>
+<item>
+<title>Leak: Accor hotels (Novotel, Ibis, Sofitel and others): guests' contact and booking data (2 min)</title>
+<link>https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wykradziono-dane-gosci-znanej-sieci-hoteli-ostrzezenie-dla-polskich-klientow</link>
+<guid isPermaLink="true">https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wykradziono-dane-gosci-znanej-sieci-hoteli-ostrzezenie-dla-polskich-klientow</guid>
+<pubDate>Sat, 02 Jan 2027 19:27:46 +0100</pubDate>
+<category>Leak</category>
+<description>&lt;p&gt;Accor, with more than 5,100 hotels in over 100 countries, told guests about stolen booking data. Niebezpiecznik warns that guests in Poland get fake e-mails and WhatsApp messages with their real booking details. The number of people, the date and the way in are not stated.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What leaked:&lt;/b&gt; Name, e-mail and postal address, phone number, loyalty number, dates of stay, room type, masked card numbers and IP addresses. Accor says passwords were not stolen.&lt;/p&gt;&lt;p&gt;&lt;b&gt;If you have an account there:&lt;/b&gt; Do not confirm or pay for a booking from a link in a message, even when the details are right. Open the hotel's site yourself or call the hotel.&lt;/p&gt;&lt;p&gt;CyberDefence24, in Polish, about 2 min.&lt;/p&gt;</description>
+</item>
+<item>
+<title>Leak: LangLion (platform of many language schools): students' names, contacts and invoices (2 min)</title>
+<link>https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/zhakowano-platforme-dla-szkol-jezykowych-ryzyko-wycieku-danych-dzieci</link>
+<guid isPermaLink="true">https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/zhakowano-platforme-dla-szkol-jezykowych-ryzyko-wycieku-danych-dzieci</guid>
+<pubDate>Sat, 02 Jan 2027 19:27:45 +0100</pubDate>
+<category>Leak</category>
+<description>&lt;p&gt;Primeon, which runs the LangLion platform for language schools, was hit on 24 December 2026 by a mass, automated attack on administrator accounts. One of the schools made it public. The number of schools and students is not stated.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What leaked:&lt;/b&gt; Names, contact details, course attendance, invoices and billing data, also of children. Whether passwords leaked is not stated.&lt;/p&gt;&lt;p&gt;&lt;b&gt;If you have an account there:&lt;/b&gt; If your or your child's school uses LangLion, ask the school what was taken, and change the password there.&lt;/p&gt;&lt;p&gt;CyberDefence24, in Polish, about 2 min.&lt;/p&gt;</description>
+</item>
+<item>
+<title>Leak: GUESS (clothes): customers' contact data, loyalty programme and purchases (2 min)</title>
+<link>https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wyciekly-dane-klientow-guess-zhakowano-dostawce</link>
+<guid isPermaLink="true">https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wyciekly-dane-klientow-guess-zhakowano-dostawce</guid>
+<pubDate>Sat, 02 Jan 2027 19:27:44 +0100</pubDate>
+<category>Leak</category>
+<description>&lt;p&gt;Attackers copied data of GUESS customers from the systems of one of its suppliers. The company told customers that its own systems were not broken into. The supplier's name, the date and the number of people are not stated.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What leaked:&lt;/b&gt; Identity and contact data, loyalty programme data, shopping preferences and purchase history. Card and account numbers are not included; passwords are not mentioned.&lt;/p&gt;&lt;p&gt;&lt;b&gt;If you have an account there:&lt;/b&gt; Be careful with offers and refunds that quote your real purchases.&lt;/p&gt;&lt;p&gt;CyberDefence24, in Polish, about 2 min.&lt;/p&gt;</description>
+</item>
+<item>
+<title>Leak: Vail Resorts (ski resorts): 8.9 million guests (1 min)</title>
+<link>https://haveibeenpwned.com/Breach/Vail</link>
+<guid isPermaLink="true">https://haveibeenpwned.com/Breach/Vail</guid>
+<pubDate>Sat, 02 Jan 2027 19:27:43 +0100</pubDate>
+<category>Leak</category>
+<description>&lt;p&gt;Data of 8.9 million guests of the American ski resort company Vail Resorts was taken in December 2026 and is now in Have I Been Pwned.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What leaked:&lt;/b&gt; E-mail addresses, names, contact details, dates of birth, survey answers, ski pass purchases and parts of card data. Passwords are not mentioned.&lt;/p&gt;&lt;p&gt;&lt;b&gt;If you have an account there:&lt;/b&gt; Check your address on the page below. Be careful with messages about ski passes.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Check yourself:&lt;/b&gt; &lt;a href="https://haveibeenpwned.com/"&gt;https://haveibeenpwned.com/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Have I Been Pwned, about 1 min.&lt;/p&gt;</description>
+</item>
+<item>
+<title>Attack: Orlen: not fully recovered five days after the attack (3 min)</title>
+<link>https://xyz.pl/dzieje-sie/prezes-orlenu-przyznaje-firma-nie-doszla-jeszcze-do-siebie-w-pelni-po-cyberataku-3007</link>
+<guid isPermaLink="true">https://xyz.pl/dzieje-sie/prezes-orlenu-przyznaje-firma-nie-doszla-jeszcze-do-siebie-w-pelni-po-cyberataku-3007</guid>
+<pubDate>Sat, 02 Jan 2027 19:17:42 +0100</pubDate>
+<category>Attack</category>
+<description>&lt;p&gt;Orlen's CEO said on 22 December 2026 that the company was not yet back to full operation after the attack of 17 December. Fuel terminals had been working again since 18 December, but it was not sure that all stations in Slovakia were open. Orlen says the attackers probably came from the East. The way in is not stated, and neither is whether customer data was taken.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Why it matters:&lt;/b&gt; The attack closed stations in Lithuania and Slovakia, stopped card payments at some Polish stations and made refuelling at Chopin Airport harder. After it, the government sent security recommendations to state companies.&lt;/p&gt;&lt;p&gt;XYZ.pl, in Polish, about 3 min.&lt;/p&gt;</description>
+</item>
+<item>
+<title>Attack: Kraków city office: first services back, most still down on 29 December (3 min)</title>
+<link>https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/krakow-przywraca-kolejne-uslugi-po-cyberataku</link>
+<guid isPermaLink="true">https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/krakow-przywraca-kolejne-uslugi-po-cyberataku</guid>
+<pubDate>Sat, 02 Jan 2027 19:17:41 +0100</pubDate>
+<category>Attack</category>
+<description>&lt;p&gt;Kraków's city office was attacked in the night of 23 to 24 December 2026 and cut its network off from the Internet. On 29 December it could again register births, take ID card applications in one place and receive e-mail on two addresses. Most other services were still down. The way in is not stated.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Why it matters:&lt;/b&gt; Users of mKraków and the city card could not buy or show tickets, and the office has not said whether personal data was taken. An audit from 2022 had warned about its security, and only some of the advice was followed.&lt;/p&gt;&lt;p&gt;CyberDefence24, in Polish, about 3 min.&lt;/p&gt;</description>
+</item>
+<item>
+<title>Attack: Lithuania: data of almost 3 million people and companies taken from a government platform (3 min)</title>
+<link>https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/wykradziono-wiecej-danych-niz-jest-obywateli-zhakowano-rzadowy-portal-na-litwie</link>
+<guid isPermaLink="true">https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/wykradziono-wiecej-danych-niz-jest-obywateli-zhakowano-rzadowy-portal-na-litwie</guid>
+<pubDate>Sat, 02 Jan 2027 19:17:40 +0100</pubDate>
+<category>Attack</category>
+<description>&lt;p&gt;On 31 December 2026 attackers took data from VIISP, the platform that connects Lithuania's state registers. The attack lasted about 30 minutes. They got names, dates of birth and identification numbers, and in some cases also bank account numbers, phone numbers and e-mail addresses. The way in is not stated; the experts suspect AI because the commands came so fast.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Why it matters:&lt;/b&gt; One shared platform gave access to the data of almost a whole country, and it took half an hour. Poland's public services also share common platforms.&lt;/p&gt;&lt;p&gt;CyberDefence24, in Polish, about 3 min.&lt;/p&gt;</description>
+</item>
+<item>
+<title>Attack: Three Dutch banks limit their services (2 min)</title>
+<link>https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/trzy-holenderskie-banki-ograniczaja-dzialalnosc-w-zwiazku-z-cyberzagrozeniami</link>
+<guid isPermaLink="true">https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/trzy-holenderskie-banki-ograniczaja-dzialalnosc-w-zwiazku-z-cyberzagrozeniami</guid>
+<pubDate>Sat, 02 Jan 2027 19:17:39 +0100</pubDate>
+<category>Attack</category>
+<description>&lt;p&gt;At the end of December 2026, NIBC and Ayvens Bank blocked access to online savings accounts after they saw more hostile activity. BNG Bank, which serves towns, schools and hospitals, switched off part of its systems and is checking whether somebody got in. Whether the three cases are connected is not known.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Why it matters:&lt;/b&gt; Some towns could not pay social benefits because their bank's systems were off. It shows how far the switch-off of one supplier reaches.&lt;/p&gt;&lt;p&gt;CyberDefence24, in Polish, about 2 min.&lt;/p&gt;</description>
+</item>
+<item>
+<title>Attack: Google: code of two Gemini models stolen from a test environment (2 min)</title>
+<link>https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/kradziez-kodu-modeli-gemini-atakujacy-wlamali-sie-do-chmury-googlea</link>
+<guid isPermaLink="true">https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/kradziez-kodu-modeli-gemini-atakujacy-wlamali-sie-do-chmury-googlea</guid>
+<pubDate>Sat, 02 Jan 2027 19:17:38 +0100</pubDate>
+<category>Attack</category>
+<description>&lt;p&gt;Attackers got into a test environment in Google's cloud on 24 and 25 December 2026 and copied the code of Gemini 4 Hydrogen and Gemini 4 Carbon. Google says it sees no sign that user data or training data was touched. It names a weakness connected with one employee's login data as the way in and gives no details.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Why it matters:&lt;/b&gt; A test environment held production code and was reached with one employee's credentials. Google also speaks of similar attempts at other AI companies.&lt;/p&gt;&lt;p&gt;CyberDefence24, in Polish, about 2 min.&lt;/p&gt;</description>
+</item>
+<item>
+<title>Attack: Apache Software Foundation: a public demo led into internal systems (3 min)</title>
+<link>https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/</link>
+<guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/</guid>
+<pubDate>Sat, 02 Jan 2027 19:17:37 +0100</pubDate>
+<category>Attack</category>
+<description>&lt;p&gt;The foundation behind hundreds of open-source projects found a break-in on 8 December 2026. The way in was a flaw (CVE-2026-149407) in a demo of Apache Syncope that was open to the Internet; it gave away administrator credentials. Internal systems, backups and stored credentials were reached. The foundation found no sign that source code or releases of its projects were touched.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Why it matters:&lt;/b&gt; A demo or test copy on the Internet is part of the attack surface when it shares credentials with real systems. Syncope users need version 4.1.5 or 4.2.0.&lt;/p&gt;&lt;p&gt;BleepingComputer, about 3 min.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE report: PaperCut NG/MF: Improper authorization in XMLRPC endpoint (9.3)</title>
+<link>https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2026-94182</link>
+<guid isPermaLink="true">https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2026-94182</guid>
+<pubDate>Sat, 02 Jan 2027 19:07:55 +0100</pubDate>
+<category>CVE report</category>
+<description>&lt;h3&gt;Severity&lt;/h3&gt;
+&lt;p&gt;Critical, CVSS 9.3 (version 4.0). Attack over the network, no account needed, nobody has to click anything.&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Attackers use it now.&lt;/b&gt; CISA added it to its list of exploited vulnerabilities on 30 December 2026.&lt;/p&gt;
+&lt;h3&gt;Summary&lt;/h3&gt;
+&lt;p&gt;A weak authentication vulnerability exists in PaperCut NG/MF’s XML-RPC system. Under some circumstances an attacker can obtain a valid token which may then be used to abuse restricted functionality.&lt;/p&gt;
+&lt;h3&gt;Steps to reproduce&lt;/h3&gt;
+&lt;p&gt;The CVE record names no published details.&lt;/p&gt;
+&lt;h3&gt;Impact&lt;/h3&gt;
+&lt;p&gt;An attacker can read all the data the vulnerable part can reach, change or delete it and slow the service down. The effects reach beyond the vulnerable part itself.&lt;/p&gt;
+&lt;h3&gt;Recommendation&lt;/h3&gt;&lt;p&gt;Update to the fixed version of your release line: 26.0.7, 25.0.14.&lt;/p&gt;
+&lt;p class="d"&gt;Affected: PaperCut NG/MF: &amp;gt;= 26.0.0 and &amp;lt; 26.0.7, or &amp;lt; 25.0.14.&lt;br&gt;&lt;a href="https://www.cve.org/CVERecord?id=CVE-2026-94182" rel="noopener noreferrer"&gt;CVE-2026-94182&lt;/a&gt;, CWE-1390, published 10 December 2026 by PaperCut.&lt;br&gt;Links: &lt;a href="https://www.papercut.com/kb/Main/security-bulletin-dec-2026/" rel="noopener noreferrer"&gt;papercut.com&lt;/a&gt;; &lt;a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-94182" rel="noopener noreferrer"&gt;cisa.gov&lt;/a&gt;.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE report: VMware vCenter sendmail authenticated command-injection vulnerability (7.2)</title>
+<link>https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2026-149566</link>
+<guid isPermaLink="true">https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2026-149566</guid>
+<pubDate>Sat, 02 Jan 2027 19:07:54 +0100</pubDate>
+<category>CVE report</category>
+<description>&lt;h3&gt;Severity&lt;/h3&gt;
+&lt;p&gt;High, CVSS 7.2 (version 3.1). Attack over the network, an administrator account is needed, nobody has to click anything.&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Attackers use it now.&lt;/b&gt; CISA added it to its list of exploited vulnerabilities on 30 December 2026.&lt;/p&gt;
+&lt;h3&gt;Summary&lt;/h3&gt;
+&lt;p&gt;VMware vCenter contains an authenticated command-injection vulnerability in the sendmail workflow. A malicious actor with network access to vCenter and administrative privileges may be able to run arbitrary commands on vCenter.&lt;br&gt;VMware vCenter 9.1.x.x: fixed in 9.1.2.0100&lt;br&gt;VMware vCenter 9.0.x.x: affected (see advisory for remediation)&lt;br&gt;VMware vCenter 8.0: fixed in 8.0 U3n&lt;br&gt;VMware Cloud Foundation (vCenter) 5.x: affected (see advisory for remediation)&lt;br&gt;VMware Telco Cloud Platform (vCenter) 3.0: affected (see advisory for remediation)&lt;br&gt;VMware Telco Cloud Platform (vCenter) 4.x: affected (see advisory for remediation)&lt;br&gt;VMware Telco Cloud Platform (vCenter) 5.0.x: affected (see advisory for remediation)&lt;br&gt;VMware Telco Cloud Platform (vCenter) 5.1.x: affected (see advisory for remediation)&lt;br&gt;VMware Telco Cloud Platform (vCenter) 5.2: affected (see advisory for remediation)&lt;br&gt;VMware Telco Cloud Infrastructure (vCenter) 3.0: affected (see advisory for remediation)&lt;/p&gt;
+&lt;h3&gt;Steps to reproduce&lt;/h3&gt;
+&lt;p&gt;The CVE record names no published details.&lt;/p&gt;
+&lt;h3&gt;Impact&lt;/h3&gt;
+&lt;p&gt;An attacker can read all the data the vulnerable part can reach, change or delete it and stop the service.&lt;/p&gt;
+&lt;h3&gt;Recommendation&lt;/h3&gt;&lt;p&gt;Update to the fixed version of your release line: 9.1.2.0100, 8.0 U3n.&lt;/p&gt;
+&lt;p class="d"&gt;Affected: VMware vCenter: &amp;gt;= 9.1.x.x and &amp;lt; 9.1.2.0100, or 9.0.x.x, or &amp;gt;= 8.0 and &amp;lt; 8.0 U3n; VMware Cloud Foundation (vCenter): 5.x; VMware Telco Cloud Platform (vCenter): 3.0, or 4.x, or 5.0.x, or 5.1.x, or 5.2; VMware Telco Cloud Infrastructure (vCenter): 3.0.&lt;br&gt;&lt;a href="https://www.cve.org/CVERecord?id=CVE-2026-149566" rel="noopener noreferrer"&gt;CVE-2026-149566&lt;/a&gt;, CWE-78, published 17 December 2026 by vmware.&lt;br&gt;Links: &lt;a href="https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937" rel="noopener noreferrer"&gt;support.broadcom.com&lt;/a&gt;; &lt;a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-149566" rel="noopener noreferrer"&gt;cisa.gov&lt;/a&gt;.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE report: drag-drop-content-types-strapi5 before 1.1.1 Missing Authentication via sort-index and batch-update (9.8)</title>
+<link>https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2027-26760</link>
+<guid isPermaLink="true">https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2027-26760</guid>
+<pubDate>Sat, 02 Jan 2027 19:07:53 +0100</pubDate>
+<category>CVE report</category>
+<description>&lt;h3&gt;Severity&lt;/h3&gt;
+&lt;p&gt;Critical, CVSS 9.8 (version 3.1). Attack over the network, no account needed, nobody has to click anything.&lt;/p&gt;
+&lt;h3&gt;Summary&lt;/h3&gt;
+&lt;p&gt;drag-drop-content-types-strapi5 before 1.1.1 contains a missing authentication vulnerability that allows unauthenticated attackers to access arbitrary content types via admin routes registered with auth disabled. Attackers can send requests to the sort-index and batch-update routes with a chosen contentType to read admin::user entries and a Super Admin&amp;#x27;s password reset token, taking over the administrator account.&lt;/p&gt;
+&lt;h3&gt;Steps to reproduce&lt;/h3&gt;
+&lt;p&gt;Not in the CVE record. Published details: &lt;a href="https://github.com/yunusemrejs/drag-drop-content-types-strapi5/blob/v1.1.0/server/src/routes/dragdrop.ts#L17-L34" rel="noopener noreferrer"&gt;github.com&lt;/a&gt; (technical write-up); &lt;a href="https://github.com/yunusemrejs/drag-drop-content-types-strapi5/blob/v1.1.0/server/src/controllers/dragdrop.ts#L22-L50" rel="noopener noreferrer"&gt;github.com&lt;/a&gt; (technical write-up).&lt;/p&gt;
+&lt;h3&gt;Impact&lt;/h3&gt;
+&lt;p&gt;An attacker can read all the data the vulnerable part can reach, change or delete it and stop the service.&lt;/p&gt;
+&lt;h3&gt;Recommendation&lt;/h3&gt;&lt;p&gt;Update to version 1.1.1 or later.&lt;/p&gt;
+&lt;p class="d"&gt;Affected: drag-drop-content-types-strapi5: &amp;lt; 1.1.1.&lt;br&gt;&lt;a href="https://www.cve.org/CVERecord?id=CVE-2027-26760" rel="noopener noreferrer"&gt;CVE-2027-26760&lt;/a&gt;, CWE-306, published 1 January 2027 by VulnCheck.&lt;br&gt;Links: &lt;a href="https://github.com/yunusemrejs/drag-drop-content-types-strapi5/blob/v1.1.0/server/src/routes/dragdrop.ts#L17-L34" rel="noopener noreferrer"&gt;github.com&lt;/a&gt; (technical write-up); &lt;a href="https://github.com/yunusemrejs/drag-drop-content-types-strapi5/blob/v1.1.0/server/src/controllers/dragdrop.ts#L22-L50" rel="noopener noreferrer"&gt;github.com&lt;/a&gt; (technical write-up); &lt;a href="https://github.com/yunusemrejs/drag-drop-content-types-strapi5/security/advisories/GHSA-469j-2wcw-wrpc" rel="noopener noreferrer"&gt;github.com&lt;/a&gt; (vendor&amp;#x27;s advisory); &lt;a href="https://github.com/yunusemrejs/drag-drop-content-types-strapi5/commit/70c8f7ccdae378540f8d23252fa89098c2189d94" rel="noopener noreferrer"&gt;github.com&lt;/a&gt; (patch); &lt;a href="https://www.vulncheck.com/advisories/CVE-2027-26760" rel="noopener noreferrer"&gt;vulncheck.com&lt;/a&gt; (advisory).&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE report: action_policy 0.7.7 before 0.7.10 Incorrect Authorization via object_id Rule Cache Keys (7.6)</title>
+<link>https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2026-163994</link>
+<guid isPermaLink="true">https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2026-163994</guid>
+<pubDate>Sat, 02 Jan 2027 19:07:52 +0100</pubDate>
+<category>CVE report</category>
+<description>&lt;h3&gt;Severity&lt;/h3&gt;
+&lt;p&gt;High, CVSS 7.6 (version 4.0). Attack over the network, a normal account is enough, nobody has to click anything, it works only under special conditions.&lt;/p&gt;
+&lt;h3&gt;Summary&lt;/h3&gt;
+&lt;p&gt;action_policy 0.7.7 before 0.7.10 contains an incorrect authorization vulnerability because policy_cache_key uses Ruby object_id values in rule cache keys stored in a shared ActionPolicy.cache_store. Authenticated attackers can repeat requests against cached rules until an allow decision for their own record is reused, creating or reading unauthorized records.&lt;/p&gt;
+&lt;h3&gt;Steps to reproduce&lt;/h3&gt;
+&lt;p&gt;Not in the CVE record. Published details: &lt;a href="https://github.com/palkan/action_policy/blob/v0.7.9/lib/action_policy/rails/ext/active_record.rb#L20-L29" rel="noopener noreferrer"&gt;github.com&lt;/a&gt; (technical write-up); &lt;a href="https://github.com/palkan/action_policy/blob/v0.7.9/lib/action_policy/policy/cache.rb#L29-L63" rel="noopener noreferrer"&gt;github.com&lt;/a&gt; (technical write-up).&lt;/p&gt;
+&lt;h3&gt;Impact&lt;/h3&gt;
+&lt;p&gt;An attacker can read all the data the vulnerable part can reach and change or delete it.&lt;/p&gt;
+&lt;h3&gt;Recommendation&lt;/h3&gt;&lt;p&gt;Update to version 0.7.10 or later.&lt;/p&gt;
+&lt;p class="d"&gt;Affected: action_policy: &amp;gt;= 0.7.7 and &amp;lt; 0.7.10.&lt;br&gt;&lt;a href="https://www.cve.org/CVERecord?id=CVE-2026-163994" rel="noopener noreferrer"&gt;CVE-2026-163994&lt;/a&gt;, CWE-863, published 2 January 2027 by VulnCheck.&lt;br&gt;Links: &lt;a href="https://github.com/palkan/action_policy/blob/v0.7.9/lib/action_policy/rails/ext/active_record.rb#L20-L29" rel="noopener noreferrer"&gt;github.com&lt;/a&gt; (technical write-up); &lt;a href="https://github.com/palkan/action_policy/blob/v0.7.9/lib/action_policy/policy/cache.rb#L29-L63" rel="noopener noreferrer"&gt;github.com&lt;/a&gt; (technical write-up); &lt;a href="https://github.com/palkan/action_policy/commit/63e021e1597bfed6e6eec7dc822318411cb57807" rel="noopener noreferrer"&gt;github.com&lt;/a&gt; (patch); &lt;a href="https://www.vulncheck.com/advisories/CVE-2026-163994" rel="noopener noreferrer"&gt;vulncheck.com&lt;/a&gt; (advisory); &lt;a href="https://github.com/palkan/action_policy/blob/v0.7.10/CHANGELOG.md" rel="noopener noreferrer"&gt;github.com&lt;/a&gt; (release notes); &lt;a href="https://rubygems.org/gems/action_policy/versions/0.7.10" rel="noopener noreferrer"&gt;rubygems.org&lt;/a&gt; (release notes).&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE report: Puma: Chunked request bodies with very small chunks allow one client to stall other connections (8.2)</title>
+<link>https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2026-162730</link>
+<guid isPermaLink="true">https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2026-162730</guid>
+<pubDate>Sat, 02 Jan 2027 19:07:51 +0100</pubDate>
+<category>CVE report</category>
+<description>&lt;h3&gt;Severity&lt;/h3&gt;
+&lt;p&gt;High, CVSS 8.2 (version 4.0). Attack over the network, no account needed, nobody has to click anything, it works only under special conditions.&lt;/p&gt;
+&lt;h3&gt;Summary&lt;/h3&gt;
+&lt;p&gt;Puma is a Ruby/Rack web server built for parallelism. Prior to 7.2.5, 8.0.6, 8.1.5, and 8.2.1, Puma reads and decodes Transfer-Encoding: chunked request bodies in Client#read_chunked_body and Client#eagerly_finish until the socket becomes empty. An unauthenticated client that continuously sends 1-byte chunks at least as fast as one server CPU core can decode them can keep the reactor thread inside the read loop, delaying connections held by that reactor while complete requests arriving in one read on a new plain TCP connection may still be served. Sending more concurrent streams than the configured number of threads can instead occupy every thread-pool worker. Directly reachable deployments and deployments behind a layer-4 load balancer are affected, whereas an HTTP reverse proxy that buffers or re-chunks request bodies removes the demonstrated trigger. This issue is fixed in versions 7.2.5, 8.0.6, 8.1.5, and 8.2.1.&lt;/p&gt;
+&lt;h3&gt;Steps to reproduce&lt;/h3&gt;
+&lt;p&gt;The CVE record names no published details.&lt;/p&gt;
+&lt;h3&gt;Impact&lt;/h3&gt;
+&lt;p&gt;An attacker can stop the service.&lt;/p&gt;
+&lt;h3&gt;Recommendation&lt;/h3&gt;&lt;p&gt;Update to the fixed version of your release line: 7.2.5, 8.0.6, 8.1.5, 8.2.1.&lt;/p&gt;
+&lt;p class="d"&gt;Affected: puma: &amp;lt; 7.2.5, or &amp;gt;= 8.0.0, &amp;lt; 8.0.6, or &amp;gt;= 8.1.0, &amp;lt; 8.1.5, or &amp;gt;= 8.2.0, &amp;lt; 8.2.1.&lt;br&gt;&lt;a href="https://www.cve.org/CVERecord?id=CVE-2026-162730" rel="noopener noreferrer"&gt;CVE-2026-162730&lt;/a&gt;, CWE-400, published 30 December 2026 by GitHub_M.&lt;br&gt;Links: &lt;a href="https://github.com/puma/puma/security/advisories/GHSA-g9rf-rjhq-wqqj" rel="noopener noreferrer"&gt;github.com&lt;/a&gt;; &lt;a href="https://github.com/puma/puma/commit/1217818a01fd6e57a2b0276f1f0b527695c5288c" rel="noopener noreferrer"&gt;github.com&lt;/a&gt;; &lt;a href="https://github.com/puma/puma/commit/5af2c0b47d54383a4c4226decc88c3d5ba420981" rel="noopener noreferrer"&gt;github.com&lt;/a&gt;; &lt;a href="https://github.com/puma/puma/commit/8db4603f7d368e594a52bbb93fd8dfb47c5509f6" rel="noopener noreferrer"&gt;github.com&lt;/a&gt;; &lt;a href="https://github.com/puma/puma/commit/da6c3995646647af11e43bed040c53ad6e443d98" rel="noopener noreferrer"&gt;github.com&lt;/a&gt;; &lt;a href="https://github.com/puma/puma/releases/tag/v7.2.5" rel="noopener noreferrer"&gt;github.com&lt;/a&gt;; &lt;a href="https://github.com/puma/puma/releases/tag/v8.0.6" rel="noopener noreferrer"&gt;github.com&lt;/a&gt;; &lt;a href="https://github.com/puma/puma/releases/tag/v8.1.5" rel="noopener noreferrer"&gt;github.com&lt;/a&gt;.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE report: Predictable privileged account credentials in CAREL boss supervisors (9.3)</title>
+<link>https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2026-149358</link>
+<guid isPermaLink="true">https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2026-149358</guid>
+<pubDate>Sat, 02 Jan 2027 19:07:50 +0100</pubDate>
+<category>CVE report</category>
+<description>&lt;h3&gt;Severity&lt;/h3&gt;
+&lt;p&gt;Critical, CVSS 9.3 (version 4.0). Attack over the network, no account needed, nobody has to click anything.&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Attackers use it now.&lt;/b&gt; CISA added it to its list of exploited vulnerabilities on 29 December 2026.&lt;/p&gt;
+&lt;h3&gt;Summary&lt;/h3&gt;
+&lt;p&gt;CAREL boss, boss one and boss micro before Service Pack 1.15.0, and CAREL boss mini before Service Pack 1.15.0 hotfix 20260501, contain a built-in privileged service account with predictable credentials. An unauthenticated remote attacker with network access to the web management interface can obtain administrative access to the supervisor. Exploitation was observed in November 2026.&lt;/p&gt;
+&lt;h3&gt;Steps to reproduce&lt;/h3&gt;
+&lt;p&gt;The CVE record names no published details.&lt;/p&gt;
+&lt;h3&gt;Impact&lt;/h3&gt;
+&lt;p&gt;An attacker can read all the data the vulnerable part can reach, change or delete it and stop the service.&lt;/p&gt;
+&lt;h3&gt;Recommendation&lt;/h3&gt;&lt;p&gt;Install Service Pack 1.15.0 (boss, boss one, boss micro; released on 10 April 2026) or Service Pack 1.15.0 hotfix 20260501 (boss mini; released on 26 May 2026), or a later release containing the fix, available through CAREL official channels.&lt;/p&gt;&lt;p&gt;Workaround: Do not expose the device to the Internet; allow remote access only through a VPN and restrict the web management interface to authorised addresses, as described in the CAREL Security Hardening Guide.&lt;/p&gt;
+&lt;p class="d"&gt;Affected: boss: &amp;lt; 1.15.0; boss one: &amp;lt; 1.15.0; boss micro: &amp;lt; 1.15.0; boss mini: &amp;lt; 1.15.0 hotfix 20260501.&lt;br&gt;&lt;a href="https://www.cve.org/CVERecord?id=CVE-2026-149358" rel="noopener noreferrer"&gt;CVE-2026-149358&lt;/a&gt;, CWE-1391, published 1 January 2027 by ENISA.&lt;br&gt;Links: &lt;a href="https://cmslr.carel.com/documents/d/global/202673_security_advisory" rel="noopener noreferrer"&gt;cmslr.carel.com&lt;/a&gt; (vendor&amp;#x27;s advisory); &lt;a href="https://www.acn.gov.it/portale/w/d5a7aad7-c573-6919-99c8-f0c7fd2c4812" rel="noopener noreferrer"&gt;acn.gov.it&lt;/a&gt; (advisory).&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE list: 43 critical and 171 high, 13 exploited now, 2 Jan</title>
+<link>https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html</link>
+<guid isPermaLink="true">https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html</guid>
+<pubDate>Sat, 02 Jan 2027 18:57:49 +0100</pubDate>
+<category>CVE list</category>
+<description>&lt;p&gt;43 critical and 171 high CVEs were published since the last list. &lt;a href="https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html" rel="noopener noreferrer"&gt;The page shows all of them&lt;/a&gt;, each as a short finding report, with filters.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Exploited now (13)&lt;/b&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2026-13403" rel="noopener noreferrer"&gt;10.0 SSRF in Trellix HX Console&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2026-160777" rel="noopener noreferrer"&gt;9.8 HaloPSA &amp;lt; 2.250.115 and Beta &amp;lt; 2.264.9 Unauthenticated Authentication Bypass via Slack Import in /api/Tickets&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2026-161211" rel="noopener noreferrer"&gt;9.8 validator: Nu Html Checker: Remote code execution in the checker service through request-supplied schemas&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2026-94182" rel="noopener noreferrer"&gt;9.3 PaperCut NG/MF: Improper authorization in XMLRPC endpoint&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2026-149358" rel="noopener noreferrer"&gt;9.3 Predictable privileged account credentials in CAREL boss supervisors&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2026-107101" rel="noopener noreferrer"&gt;9.2 Authentication bypass by spoofing in Trellix HX Console&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2026-107105" rel="noopener noreferrer"&gt;9.2 Authentication bypass in Trellix HX Console&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2026-160619" rel="noopener noreferrer"&gt;9.2 Unsafe deserialization in NG, MF&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2026-52728" rel="noopener noreferrer"&gt;8.9 GenericObject: Authenticated RCE via type-name substitution into generated locale PHP file&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2020-15175" rel="noopener noreferrer"&gt;7.4 Unauthenticated File Deletion in GLPI&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2026-149566" rel="noopener noreferrer"&gt;7.2 VMware vCenter sendmail authenticated command-injection vulnerability&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2026-160616" rel="noopener noreferrer"&gt;7.1 NG, MF: Configuration can be changed by non-privileged users&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2026-160618" rel="noopener noreferrer"&gt;5.9 NG, MF: Scan destination validation&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Widely used products (10)&lt;/b&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2026-160620" rel="noopener noreferrer"&gt;9.2 PaperCut NG, PaperCut MF: Privilege escalation via improper Unicode handling&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2026-163888" rel="noopener noreferrer"&gt;8.8 calibre before 9.22.0 Code Execution via Content Server Recipe Filter Bypass&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2026-163887" rel="noopener noreferrer"&gt;8.8 huggingface_hub 1.9.0 before 1.29.0 Pickle Deserialization via load_torch_model&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2026-163743" rel="noopener noreferrer"&gt;8.7 RDoc 4.0.0 before 8.2.0 Path Traversal via RDoc::RI::Servlet#asset on Windows&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2026-163904" rel="noopener noreferrer"&gt;8.6 PostGIS before 3.3.11, 3.4.7, 3.5.8, 3.6.5, and 3.7.1 SQL Injection via postgis_topology&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2026-97727" rel="noopener noreferrer"&gt;8.6 Unrestricted file upload in Document Server&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2026-162730" rel="noopener noreferrer"&gt;8.2 Puma: Chunked request bodies with very small chunks allow one client to stall other connections&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2026-158615" rel="noopener noreferrer"&gt;7.4 Out-of-bounds write in HAProxy&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2026-163997" rel="noopener noreferrer"&gt;7.1 Scrapy 2.20.0 Denial of Service via Redirected robots.txt in RobotsTxtMiddleware&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2026-163769" rel="noopener noreferrer"&gt;7.1 Scrapy before 2.20.0 SSRF via Non-HTTP URL Schemes in SitemapSpider&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Critical in everything else (42)&lt;/b&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2026-163802" rel="noopener noreferrer"&gt;10.0 D-Link DCS-932L alphapd websKernalParameter os command injection&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2026-163832" rel="noopener noreferrer"&gt;10.0 Tenda HG9/HG10 tftpd missing authentication&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2026-163831" rel="noopener noreferrer"&gt;10.0 TOTOLINK EX200 cstecgi.cgi missing authentication&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2026-163830" rel="noopener noreferrer"&gt;10.0 TOTOLINK N600R cstecgi.cgi UploadCustomModule missing authentication&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2026-163799" rel="noopener noreferrer"&gt;9.9 D-Link DAP-1360 webupg UPGCGI_WebShell os command injection&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2026-163835" rel="noopener noreferrer"&gt;9.9 Tenda HG9/HG10 Boa formeponConf os command injection&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2026-163833" rel="noopener noreferrer"&gt;9.9 Tenda HG9/HG10 Boa formUploadConfig os command injection&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2026-163834" rel="noopener noreferrer"&gt;9.9 Tenda HG9/HG10 Goform boa formTracert6 os command injection&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2026-163836" rel="noopener noreferrer"&gt;9.9 Tenda V12 Boa formPingV6 os command injection&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2026-163817" rel="noopener noreferrer"&gt;9.9 TRENDnet TEW-752DRU cgibin out-of-bounds write&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2026-163814" rel="noopener noreferrer"&gt;9.9 TRENDnet TEW-752DRU SEAMA Firmware Upload cgibin file inclusion&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2026-163815" rel="noopener noreferrer"&gt;9.9 TRENDnet TEW-752DRU WAN os command injection&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2026-160013" rel="noopener noreferrer"&gt;9.9 WordPress Contest Gallery plugin &amp;lt; 35.0.3 - Remote Code Execution (RCE) vulnerability&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2027-26730" rel="noopener noreferrer"&gt;9.8 Cozy-Nest through 2.4.4 Missing Authentication File Read and Deletion via /cozy-nest/image&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2026-163973" rel="noopener noreferrer"&gt;9.8 Data-Analysis-Agent before 1.7.2 Unauthenticated RCE via /api/mcp/servers&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2026-163740" rel="noopener noreferrer"&gt;9.8 Dolibarr ERP CRM 8.0.0 through 24.0.4 Authentication Bypass via LDAP Empty Password&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2027-26760" rel="noopener noreferrer"&gt;9.8 drag-drop-content-types-strapi5 before 1.1.1 Missing Authentication via sort-index and batch-update&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2027-26852" rel="noopener noreferrer"&gt;9.8 face_recognition through 1.4.4 Missing Authentication via JupyterLab in Kubeflow Docker Images&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2027-26756" rel="noopener noreferrer"&gt;9.8 Jellyfin-MonWUI-Plugin through 3.7.0 Missing Authentication via JMSFusion Configuration and /slider&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://matiyas.github.io/incident-reading-feed/cve/2027-01-02.html#CVE-2026-164079" rel="noopener noreferrer"&gt;9.8 MailEnable before 10.63 Unauthenticated RCE via SMTP Inbound Scripting MAIL FROM&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;22 more on the page.&lt;/p&gt;</description>
+</item>
+<item>
+<title>News: US agencies: replace P-256 and Ed25519 faster than planned (3 min)</title>
+<link>https://cyberdefence24.pl/cyberbezpieczenstwo/migracja-do-kryptografii-postkwantowej-musi-przyspieszyc-agencje-alarmuja</link>
+<guid isPermaLink="true">https://cyberdefence24.pl/cyberbezpieczenstwo/migracja-do-kryptografii-postkwantowej-musi-przyspieszyc-agencje-alarmuja</guid>
+<pubDate>Sat, 02 Jan 2027 18:47:36 +0100</pubDate>
+<category>News</category>
+<description>&lt;p&gt;CISA, NSA and NIST asked organisations to move quickly from DSA, pairing-based curves, old Diffie-Hellman groups and elliptic curves such as P-256 and Ed25519 to post-quantum algorithms. The reason is recent progress in attacks on the mathematics, in which AI models took part. The agencies see no direct, widespread threat to systems in use yet.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Why it matters:&lt;/b&gt; P-256 and Ed25519 are in HTTPS certificates, SSH keys, passkeys and signed tokens. A list of where a system uses them is the first step of a move.&lt;/p&gt;&lt;p&gt;CyberDefence24, in Polish, about 3 min.&lt;/p&gt;</description>
+</item>
+<item>
+<title>Learn: Ansible Galaxy Compromise: What We Verified Across 1,026 Collection Versions, and How to Check Your Exposure (7 min)</title>
+<link>https://www.stepsecurity.io/blog/ansible-galaxy-compromise-what-we-verified-how-to-check-exposure</link>
+<guid isPermaLink="true">https://www.stepsecurity.io/blog/ansible-galaxy-compromise-what-we-verified-how-to-check-exposure</guid>
+<pubDate>Sat, 02 Jan 2027 18:37:50 +0100</pubDate>
+<category>Learn</category>
+<description>&lt;p&gt;On 7 December an attacker uploaded 14 collections to Ansible Galaxy, the public registry for Ansible content. Galaxy's import worker ran ansible-doc on every upload, which imported the upload's Python files, so their top-level code ran inside the worker. The payloads read environment variables, ~/.aws, Galaxy's settings file, the Kubernetes service-account token and cloud metadata endpoints, listed cluster secrets, and finally queried Galaxy's PostgreSQL database for users' GitHub OAuth tokens and the admin password hash. The output went to the error stream of an import that failed on purpose, so the import log showed it to the uploader. Red Hat set run_ansible_doc = False on 27 December.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Why read it:&lt;/b&gt; Trains: spotting server-side processing that executes uploaded content, and limiting what that worker can reach. Read from 'TL;DR for defenders' to 'What this means for you'. List each credential the import worker held and how the output got back to the attacker.&lt;/p&gt;&lt;p&gt;StepSecurity, about 7 min. Topic: Uploaded code execution, secrets.&lt;/p&gt;</description>
+</item>
+<item>
+<title>Learn: Forgejo Actions Flaw Exposes Secrets, Exploited (CVE-2026-159194) (8 min)</title>
+<link>https://blog.ostorlab.co/forgejo-actions-flaw-secrets-cve-2026-159194.html</link>
+<guid isPermaLink="true">https://blog.ostorlab.co/forgejo-actions-flaw-secrets-cve-2026-159194.html</guid>
+<pubDate>Sat, 02 Jan 2027 18:37:49 +0100</pubDate>
+<category>Learn</category>
+<description>&lt;p&gt;Forgejo, the Git hosting software behind Codeberg, runs pull_request_target workflows with the repository's secrets and reads the workflow file from the pull request's base. NewPullRequest in services/pull/pull.go accepted any base name Git could resolve, not only a branch. The attacker opens a pull request from a fork, so their commit with a workflow in .forgejo/workflows/ lands in the target repository as refs/pull/N/head. A second pull request names that commit as its base in git-describe form, such as main-1-g&amp;lt;hash&amp;gt;, and the runner executes it with the secrets. The CVE record says it was exploited in December 2026; Codeberg says a contributor used it against the Forgejo organisation.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Why read it:&lt;/b&gt; Trains: checking what a privileged CI workflow trusts. Read 'TL;DR', then from 'What is the root cause?' to 'Why does the fix work?'. Find the check that asked whether a name resolves in Git instead of whether it is a branch, and see how git show-ref --verify closes it.&lt;/p&gt;&lt;p&gt;Ostorlab, about 8 min. Topic: CI/CD secrets, ref validation.&lt;/p&gt;</description>
+</item>
 <item>
 <title>ProjectDiscovery Supply Chain Incident: What Nuclei Templates v10.5.6 and nuclei-action@v3 Exposed (11 min)</title>
 <link>https://safedep.io/blog/projectdiscovery-supply-chain-attack-nuclei-templates</link>

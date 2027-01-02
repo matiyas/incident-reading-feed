@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <opml version="2.0">
 <head>
-<title>Incident reading</title>
+<title>Cybersecurity daily</title>
 </head>
 <body>
-<outline type="rss" text="Incident reading: daily picks" title="Incident reading: daily picks" xmlUrl="https://matiyas.github.io/incident-reading-feed/feed.xml" htmlUrl="https://matiyas.github.io/incident-reading-feed/"/>
+<outline type="rss" text="Cybersecurity daily" title="Cybersecurity daily" xmlUrl="https://matiyas.github.io/incident-reading-feed/feed.xml" htmlUrl="https://matiyas.github.io/incident-reading-feed/"/>
 </body>
 </opml>
